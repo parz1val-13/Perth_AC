@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Gallery - CoolAir Perth | AC Installation Showcase</title>
+    
+    <!-- Bootstrap 5.3 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+    <!-- Modern Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <i class="fas fa-snowflake text-primary me-2"></i>
+                CoolAir Perth
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary btn-sm ms-2 px-3" href="contact.html" style="color: white !important;">
+                            <i class="fas fa-phone me-1"></i>Get Quote
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gallery Hero Section -->
+    <section class="hero-section bg-primary text-white">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center" style="margin-top: 80px;">
+                <div class="col-lg-6">
+                    <div class="hero-content animate-fade-in">
+                        <h1 class="display-4 fw-bold mb-4">Our Work Gallery</h1>
+                        <p class="lead mb-4">Discover our premium air conditioning installations across Perth. From residential split systems to large commercial projects, see the quality and craftsmanship that sets us apart.</p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <div class="feature-badge">
+                                <i class="fas fa-images me-2"></i>500+ Projects Completed
+                            </div>
+                            <div class="feature-badge">
+                                <i class="fas fa-star me-2"></i>Premium Quality Work
+                            </div>
+                            <div class="feature-badge">
+                                <i class="fas fa-tools me-2"></i>Professional Installation
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image animate-slide-in-right">
+                        <img src="https://via.placeholder.com/600x400/0066cc/ffffff?text=Featured+Installation" 
+                             alt="Featured AC Installation" class="img-fluid rounded shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filter Section -->
+    <section class="py-4 bg-light">
+        <div class="container">
+            <div class="text-center">
+                <div class="btn-group" role="group" aria-label="Gallery filters">
+                    <button type="button" class="btn btn-outline-primary active" data-filter="all">All Projects</button>
+                    <button type="button" class="btn btn-outline-primary" data-filter="residential">Residential</button>
+                    <button type="button" class="btn btn-outline-primary" data-filter="commercial">Commercial</button>
+                    <button type="button" class="btn btn-outline-primary" data-filter="ducted">Ducted Systems</button>
+                    <button type="button" class="btn btn-outline-primary" data-filter="split">Split Systems</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4" id="galleryGrid">
+                <!-- Residential Projects -->
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="residential split">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="https://via.placeholder.com/400x300/0066cc/ffffff?text=Split+System+Installation" 
+                                 alt="Residential Split System" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5 class="text-white fw-bold mb-2">Modern Split System</h5>
+                                    <p class="text-white mb-3">High-efficiency Daikin split system installation in Subiaco home</p>
+                                    <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#galleryModal" 
+                                            data-image="https://via.placeholder.com/800x600/0066cc/ffffff?text=Split+System+Installation"
+                                            data-title="Modern Split System"
+                                            data-description="High-efficiency Daikin split system installation in Subiaco home with smart thermostat integration">
+                                        <i class="fas fa-search-plus me-1"></i>View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-primary">Residential</span>
+                                <span class="badge bg-secondary">Split System</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="residential ducted">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="https://via.placeholder.com/400x300/0066cc/ffffff?text=Ducted+AC+Installation" 
+                                 alt="Ducted Air Conditioning" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5 class="text-white fw-bold mb-2">Ducted AC System</h5>
+                                    <p class="text-white mb-3">Complete ducted system with zoning for luxury Cottesloe residence</p>
+                                    <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                                            data-image="https://via.placeholder.com/800x600/0066cc/ffffff?text=Ducted+AC+Installation"
+                                            data-title="Ducted AC System"
+                                            data-description="Complete ducted system with 6-zone control for luxury Cottesloe residence">
+                                        <i class="fas fa-search-plus me-1"></i>View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-primary">Residential</span>
+                                <span class="badge bg-secondary">Ducted</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="commercial">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="https://via.placeholder.com/400x300/0066cc/ffffff?text=Commercial+Office+AC" 
+                                 alt="Commercial Installation" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5 class="text-white fw-bold mb-2">Office Building AC</h5>
+                                    <p class="text-white mb-3">Large commercial installation for Perth CBD office building</p>
+                                    <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                                            data-image="https://via.placeholder.com/800x600/0066cc/ffffff?text=Commercial+Office+AC"
+                                            data-title="Office Building AC"
+                                            data-description="Multi-floor commercial HVAC system for 15-story Perth CBD office building">
+                                        <i class="fas fa-search-plus me-1"></i>View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-warning">Commercial</span>
+                                <span class="badge bg-secondary">HVAC System</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="residential split">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="https://via.placeholder.com/400x300/0066cc/ffffff?text=Multi+Head+Split" 
+                                 alt="Multi-Head Split System" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5 class="text-white fw-bold mb-2">Multi-Head Split</h5>
+                                    <p class="text-white mb-3">Mitsubishi multi-head system for family home in Fremantle</p>
+                                    <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                                            data-image="https://via.placeholder.com/800x600/0066cc/ffffff?text=Multi+Head+Split"
+                                            data-title="Multi-Head Split"
+                                            data-description="Mitsubishi 4-head split system with individual room control for Fremantle family home">
+                                        <i class="fas fa-search-plus me-1"></i>View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-primary">Residential</span>
+                                <span class="badge bg-secondary">Multi-Split</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="commercial">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="https://via.placeholder.com/400x300/0066cc/ffffff?text=Retail+Store+AC" 
+                                 alt="Retail Store AC" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5 class="text-white fw-bold mb-2">Retail Store AC</h5>
+                                    <p class="text-white mb-3">Climate control system for shopping center retail space</p>
+                                    <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                                            data-image="https://via.placeholder.com/800x600/0066cc/ffffff?text=Retail+Store+AC"
+                                            data-title="Retail Store AC"
+                                            data-description="Energy-efficient climate control for 2000sqm shopping center retail space">
+                                        <i class="fas fa-search-plus me-1"></i>View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-warning">Commercial</span>
+                                <span class="badge bg-secondary">Retail</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 gallery-item" data-category="residential ducted">
+                    <div class="gallery-card">
+                        <div class="gallery-image">
+                            <img src="https://via.placeholder.com/400x300/0066cc/ffffff?text=Luxury+Home+Ducted" 
+                                 alt="Luxury Home Ducted AC" class="img-fluid">
+                            <div class="gallery-overlay">
+                                <div class="gallery-content">
+                                    <h5 class="text-white fw-bold mb-2">Luxury Home Ducted</h5>
+                                    <p class="text-white mb-3">Premium ducted system with smart home integration</p>
+                                    <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#galleryModal"
+                                            data-image="https://via.placeholder.com/800x600/0066cc/ffffff?text=Luxury+Home+Ducted"
+                                            data-title="Luxury Home Ducted"
+                                            data-description="High-end ducted AC with smart home automation and 8-zone control">
+                                        <i class="fas fa-search-plus me-1"></i>View Details
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gallery-info">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-primary">Residential</span>
+                                <span class="badge bg-secondary">Premium</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Project Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="" alt="" class="img-fluid mb-3" id="modalImage">
+                    <p id="modalDescription"></p>
+                </div>
+                <div class="modal-footer">
+                    <a href="contact.html" class="btn btn-primary">Get Similar Quote</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h2 class="display-6 fw-bold mb-3">Ready for Your Perfect AC Installation?</h2>
+                    <p class="lead mb-0">Let us create a custom air conditioning solution for your home or business.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="contact.html" class="btn btn-light btn-lg me-3 mb-2">
+                        <i class="fas fa-calendar-check me-2"></i>Get Free Quote
+                    </a>
+                    <a href="tel:+61-8-1234-5678" class="btn btn-outline-light btn-lg mb-2">
+                        <i class="fas fa-phone me-2"></i>Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <h4 class="fw-bold mb-3">
+                            <i class="fas fa-snowflake text-primary me-2"></i>
+                            CoolAir Perth
+                        </h4>
+                        <p class="mb-4">Perth's premier air conditioning specialists, providing reliable installation, repair, and maintenance services since 2008.</p>
+                        <div class="social-links">
+                            <a href="#" class="text-white me-3"><i class="fab fa-facebook fs-5"></i></a>
+                            <a href="#" class="text-white me-3"><i class="fab fa-google fs-5"></i></a>
+                            <a href="#" class="text-white me-3"><i class="fab fa-linkedin fs-5"></i></a>
+                            <a href="#" class="text-white"><i class="fab fa-instagram fs-5"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="fw-bold mb-3">Services</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="services.html" class="text-light-50">AC Installation</a></li>
+                        <li><a href="services.html" class="text-light-50">AC Repair</a></li>
+                        <li><a href="services.html" class="text-light-50">Maintenance</a></li>
+                        <li><a href="services.html" class="text-light-50">Emergency Service</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="fw-bold mb-3">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light-50">About Us</a></li>
+                        <li><a href="gallery.html" class="text-light-50">Gallery</a></li>
+                        <li><a href="contact.html" class="text-light-50">Contact</a></li>
+                        <li><a href="#" class="text-light-50">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">Contact Info</h5>
+                    <div class="contact-info">
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="fas fa-map-marker-alt text-primary me-3"></i>
+                            <span>123 Main Street, Perth WA 6000</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="fas fa-phone text-primary me-3"></i>
+                            <span>(08) 1234 5678</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="fas fa-envelope text-primary me-3"></i>
+                            <span>info@coolairperth.com.au</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="fas fa-clock text-primary me-3"></i>
+                            <span>24/7 Emergency Service</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 CoolAir Perth. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Licensed Air Conditioning Contractor | ABN: 12 345 678 901</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Bootstrap 5.3 JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="../js/main.js"></script>
+    <script src="../js/animations.js"></script>
+
+    <style>
+        .feature-badge {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 2rem;
+            font-size: 0.9rem;
+            backdrop-filter: blur(10px);
+        }
+        
+        /* Fixed Gallery Card Styles */
+        .gallery-card {
+            border-radius: 0.5rem;
+            overflow: hidden;
+            box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+            transition: all 0.3s ease;
+            background: white;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            min-height: 350px; /* Fixed minimum height */
+        }
+        
+        .gallery-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+        }
+        
+        .gallery-image {
+            position: relative;
+            overflow: hidden;
+            flex: 1;
+            min-height: 280px; /* Fixed minimum height for image area */
+            max-height: 280px; /* Fixed maximum height for image area */
+        }
+        
+        .gallery-image img {
+            transition: transform 0.3s ease;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.8));
+            opacity: 0;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: flex-end;
+            padding: 1.5rem;
+        }
+        
+        .gallery-content {
+            width: 100%;
+        }
+        
+        .gallery-content h5 {
+            margin-bottom: 0.5rem !important;
+            font-size: 1.1rem;
+        }
+        
+        .gallery-content p {
+            margin-bottom: 1rem !important;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+        
+        .gallery-card:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        .gallery-card:hover .gallery-image img {
+            transform: scale(1.05);
+        }
+        
+        .gallery-info {
+            padding: 1rem;
+            background: white;
+            flex-shrink: 0;
+            height: 60px; /* Fixed height for info section */
+            display: flex;
+            align-items: center;
+        }
+        
+        .btn-group .btn {
+            margin: 0.25rem;
+        }
+        
+        .gallery-item {
+            transition: all 0.3s ease;
+            margin-bottom: 1rem;
+        }
+        
+        .gallery-item.hidden {
+            display: none !important;
+        }
+        
+        /* Ensure buttons are properly visible */
+        .gallery-content .btn {
+            background: var(--primary-color) !important;
+            border: none !important;
+            color: white !important;
+            padding: 0.5rem 1rem !important;
+            font-size: 0.875rem !important;
+            border-radius: 0.375rem !important;
+            transition: all 0.3s ease !important;
+        }
+        
+        .gallery-content .btn:hover {
+            background: var(--primary-dark) !important;
+            transform: translateY(-1px) !important;
+        }
+        
+        /* Prevent content cutoff */
+        .gallery-content * {
+            z-index: 10;
+            position: relative;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .gallery-card {
+                min-height: 320px;
+            }
+            
+            .gallery-image {
+                min-height: 250px;
+                max-height: 250px;
+            }
+            
+            .gallery-content h5 {
+                font-size: 1rem;
+            }
+            
+            .gallery-content p {
+                font-size: 0.85rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .gallery-card {
+                min-height: 300px;
+            }
+            
+            .gallery-image {
+                min-height: 220px;
+                max-height: 220px;
+            }
+            
+            .gallery-overlay {
+                padding: 1rem;
+            }
+        }
+    </style>
+
+    <script>
+        // Gallery filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('[data-filter]');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // Update active button
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filter gallery items with smooth transition
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category').includes(filter)) {
+                            item.classList.remove('hidden');
+                            item.style.opacity = '0';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                            }, 100);
+                        } else {
+                            item.style.opacity = '0';
+                            setTimeout(() => {
+                                item.classList.add('hidden');
+                            }, 300);
+                        }
+                    });
+                });
+            });
+            
+            // Modal functionality
+            const galleryModal = document.getElementById('galleryModal');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalImage = document.getElementById('modalImage');
+            const modalDescription = document.getElementById('modalDescription');
+            
+            galleryModal.addEventListener('show.bs.modal', function(event) {
+                const button = event.relatedTarget;
+                const title = button.getAttribute('data-title');
+                const image = button.getAttribute('data-image');
+                const description = button.getAttribute('data-description');
+                
+                modalTitle.textContent = title;
+                modalImage.src = image;
+                modalImage.alt = title;
+                modalDescription.textContent = description;
+            });
+            
+            // Ensure images are loaded and cards maintain their height
+            const images = document.querySelectorAll('.gallery-image img');
+            images.forEach(img => {
+                img.addEventListener('load', function() {
+                    this.style.opacity = '1';
+                });
+                
+                // Set initial opacity for smooth loading
+                img.style.opacity = '0';
+                img.style.transition = 'opacity 0.3s ease';
+                
+                // If image is already cached/loaded
+                if (img.complete) {
+                    img.style.opacity = '1';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

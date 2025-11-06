@@ -1,0 +1,37 @@
+// This file contains reusable SCSS mixins for common styles and responsive design patterns.
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin transition($property, $duration, $timing: ease) {
+    transition: $property $duration $timing;
+}
+
+@mixin responsive-font($size, $breakpoint) {
+    font-size: $size;
+
+    @media (max-width: $breakpoint) {
+        font-size: ($size * 0.8);
+    }
+}
+
+@mixin box-shadow($shadow) {
+    box-shadow: $shadow;
+}
+
+@mixin clearfix {
+    &::after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+}
+
+@mixin grid($columns) {
+    display: grid;
+    grid-template-columns: repeat($columns, 1fr);
+    gap: 1rem;
+}

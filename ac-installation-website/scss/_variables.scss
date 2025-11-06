@@ -1,0 +1,20 @@
+// This file defines color variables and other design tokens for consistent styling across the website.
+
+$primary-color: #007bff; // Bootstrap primary color
+$secondary-color: #6c757d; // Bootstrap secondary color
+$success-color: #28a745; // Success color for notifications
+$danger-color: #dc3545; // Danger color for alerts
+$warning-color: #ffc107; // Warning color for alerts
+$info-color: #17a2b8; // Info color for notifications
+$light-color: #f8f9fa; // Light background color
+$dark-color: #343a40; // Dark text color
+
+$font-family-base: 'Arial', sans-serif; // Base font family
+$font-size-base: 1rem; // Base font size
+$line-height-base: 1.5; // Base line height
+
+$border-radius: 0.25rem; // Border radius for buttons and inputs
+$box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075); // Box shadow for elements
+
+$transition-speed: 0.3s; // Transition speed for animations
+$animation-ease: ease-in-out; // Easing function for animations
